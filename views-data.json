@@ -1,8 +1,8 @@
 {
- "views": 709,
- "last_raw": 709,
+ "views": 711,
+ "last_raw": 711,
  "self_inc": 0,
- "fetched_at": "2026-12-07T06:06:47Z",
+ "fetched_at": "2026-12-07T22:28:13Z",
  "last_verified_date": "2026-11-03",
  "note": "455 was user-observed on Nov 3. Live refresh will fetch current raw counter.",
  "last_displayed_sync": "2026-11-03T05:19:00Z"
