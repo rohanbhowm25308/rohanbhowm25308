@@ -1,12 +1,12 @@
 {
  "seed": false,
  "totals": {
-  "commit": 546,
+  "commit": 547,
   "issue": 0,
   "pr": 0,
   "review": 0,
-  "repo": 63,
-  "total": 609,
+  "repo": 64,
+  "total": 611,
   "stars": 1,
   "forks": 1
  },
@@ -27,14 +27,14 @@
    75
   ],
   [
-   "HTML",
-   "#367BFF",
+   "CSS",
+   "#183C98",
    9
   ],
   [
-   "CSS",
-   "#183C98",
-   8
+   "HTML",
+   "#367BFF",
+   9
   ]
  ]
 }
