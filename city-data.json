@@ -1,12 +1,12 @@
 {
  "seed": false,
  "totals": {
-  "commit": 571,
+  "commit": 554,
   "issue": 0,
   "pr": 0,
   "review": 0,
-  "repo": 65,
-  "total": 636,
+  "repo": 64,
+  "total": 618,
   "stars": 1,
   "forks": 1
  },
@@ -14,7 +14,7 @@
   [
    "Python",
    "#1A3CA0",
-   372
+   355
   ],
   [
    "Jupyter Notebook",
