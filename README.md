@@ -67,7 +67,7 @@
 
 *Every commit builds another tower — rebuilt automatically every day.*
 
-<img src="./city.svg?v=202612301339" alt="Animated contribution city" width="100%"/>
+<img src="./city.svg?v=202612302102" alt="Animated contribution city" width="100%"/>
 
 <br/><br/>
 
